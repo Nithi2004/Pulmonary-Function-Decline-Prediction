@@ -713,7 +713,7 @@ elif page == "📦 Batch Analysis":
             #             <div style="color:#fff; font-size:1rem; font-weight:700;">{msg_b}</div>
             #             <div style="color:rgba(255,255,255,0.55); font-size:0.78rem; margin-top:0.2rem;">
             #                 Method: <b>{method}</b> · Records: {len(df_res)} · Ground truth column: abnormality_type
-            #             </div>
+            #             </div> 
             #         </div>
             #     </div>
             #     """, unsafe_allow_html=True)
